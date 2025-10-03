@@ -13,5 +13,13 @@ export default defineConfig({
   server: {
     port: 3000,
     open: true
+  },
+  build: {
+    rollupOptions: {
+      onwarn(warning, warn) {
+        // Suppress all warnings
+        return;
+      }
+    }
   }
 })
