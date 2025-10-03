@@ -1,0 +1,12 @@
+# Example .gitignore for a React/TypeScript project
+node_modules/
+build/
+dist/
+.env
+.DS_Store
+*.log
+coverage/
+# VS Code settings
+.vscode/
+# OS generated files
+Thumbs.db
