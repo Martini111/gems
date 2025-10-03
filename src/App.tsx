@@ -266,11 +266,11 @@ export default function App() {
 
   return (
     <div 
-      className="h-screen w-full dark relative overflow-hidden" 
-      style={{ backgroundColor: '#010101' }}
+      className="fixed inset-0 w-screen h-screen dark overflow-hidden" 
+      style={{ backgroundColor: '#010101', touchAction: 'none' }}
     >
       {/* New Figma Status Bar - Full Screen and On Top */}
-      <div className="fixed top-0 left-0 right-0 z-[1200] h-[62px] w-full">
+      <div className="absolute top-0 left-0 right-0 z-[1200] h-[62px] w-full">
         <div className="w-full h-full">
           <StatusBarIPhone />
         </div>
